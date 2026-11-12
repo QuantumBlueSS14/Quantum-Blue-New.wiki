@@ -9,7 +9,8 @@ https://github.com/impstation/imp-station-14/wiki/Coding-Standards
 # General notes
 - Ensure that your changelog is formatted as provided in the PR template. Only player-facing changes need a changelog. Ask for help if you need it!
 - Map changelogs should specify the map they're for and be thorough!! For example:
-` - tweak: Asterisk: Gave the HoP a funding allocation computer
+`
+- tweak: Asterisk: Gave the HoP a funding allocation computer
 - tweak: Atlas: Added two chem shelves to medbay
 - tweak: Byoin: Fixed up solars
 - tweak: Chibi: Completely redone arrivals
