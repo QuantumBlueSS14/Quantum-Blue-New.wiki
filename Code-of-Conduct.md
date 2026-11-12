@@ -1,0 +1,3 @@
+- Don't be rude to others. This is a collaborative project and nobody should be made feel bad over their contributions, no matter how much you disagree with them.
+- Keep things on topic. Comments to show excitement and hype for a PR are allowed within reason, but please do not comment just to make jokes. Remember that commenting on others' PRs sends them e-mails.
+- Constructive criticism is always welcome, but frequent comments only to display disagreement without consideration for the author's intent will not be tolerated.
