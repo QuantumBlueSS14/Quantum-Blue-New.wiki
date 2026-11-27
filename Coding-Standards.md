@@ -1,8 +1,9 @@
-# Upstreams' Coding Guidelines
+# Upstream's Coding Guidelines
 Our guidelines are WIP but are still based off of WizDen's and Impstation's, so feel free to check those as well:
 
 Wizden's:
 https://docs.spacestation14.com/en/general-development/codebase-info/conventions.html
+
 Impstation's:
 https://github.com/impstation/imp-station-14/wiki/Coding-Standards
 
@@ -33,12 +34,12 @@ If it's a single line change:
 
 If it's a multiple line change:
 
-`# QB Edit Start
+```# QB Edit Start
   - type: Speech
     speechSounds: Monkey
     speechVerb: Monkey
     allowedEmotes: ['Scream', 'Laugh'] 
-# QB Edit End`
+# QB Edit End```
 
 If you are changing a value, where it might be worth noting the original:
 
