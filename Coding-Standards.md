@@ -34,12 +34,12 @@ If it's a single line change:
 
 If it's a multiple line change:
 
-```# QB Edit Start
-  - type: Speech
+`# QB Edit Start`
+  `- type: Speech
     speechSounds: Monkey
     speechVerb: Monkey
-    allowedEmotes: ['Scream', 'Laugh'] 
-# QB Edit End```
+    allowedEmotes: ['Scream', 'Laugh']`
+  `# QB Edit End`
 
 If you are changing a value, where it might be worth noting the original:
 
